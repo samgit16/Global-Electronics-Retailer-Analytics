@@ -1,0 +1,26 @@
+-- Database Exploration --
+
+SELECT * FROM INFORMATION_SCHEMA.COLUMNS
+WHERE TABLE_NAME = 'Exchange_Rates'
+
+SELECT * FROM INFORMATION_SCHEMA.TABLES
+
+SELECT TOP 10 * 
+FROM Customers
+
+SELECT TOP 10 * 
+FROM Products
+
+SELECT TOP 10 * 
+FROM Sales
+
+SELECT TOP 10 * 
+FROM Exchange_Rates
+
+SELECT TOP 10 * 
+FROM Stores
+
+
+
+
+SELECT * FROM Data_Dictionary
