@@ -1,6 +1,6 @@
 # 📊 Global Electronics Retailer Analytics
 
-### End-to-End SQL Analytics Project | Exploratory Data Analysis | Advanced SQL | Business Intelligence
+### SQL Analytics Project | Exploratory Data Analysis | Advanced SQL | Business Intelligence
 
 An end-to-end SQL analytics project that transforms raw retail transaction data into meaningful business insights using structured exploratory data analysis, advanced SQL techniques, and executive-ready reporting.
 
